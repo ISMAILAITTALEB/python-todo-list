@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>To-Do List</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+<main class="app">
+  <header>
+    <div class="logo">✓</div>
+    <div>
+      <h1>To-Do List</h1>
+      <p id="subtitle">0 of 0 tasks completed</p>
+    </div>
+  </header>
+
+  <div class="progress"><div id="progressBar"></div></div>
+
+  <form id="addForm" class="add-row">
+    <input id="taskInput" type="text" placeholder="Add a new task..." autocomplete="off" />
+    <button type="submit" class="btn primary">+ Add</button>
+  </form>
+
+  <div class="filters">
+    <button class="chip active" data-filter="all">All</button>
+    <button class="chip" data-filter="active">Active</button>
+    <button class="chip" data-filter="done">Done</button>
+    <button id="clearDone" class="clear" type="button">Clear completed</button>
+  </div>
+
+  <ul id="taskList" class="task-list"></ul>
+  <p id="empty" class="empty" hidden>No tasks here yet.<br />Add your first task above.</p>
+
+  <footer>Built by Ismail Ait taleb · Python + HTML/CSS/JavaScript</footer>
+</main>
+<script src="script.js"></script>
+</body>
+</html>

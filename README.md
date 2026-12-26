@@ -27,3 +27,9 @@ python gui.py
 ```
 
 Clean minimal design — white cards, charcoal text, blue accent. Click the circle to complete a task, ✕ to delete, Enter to add. Shares the same `tasks.json` with the CLI.
+
+## Web design — live demo
+
+**Live:** https://ismailaittaleb.github.io/python-todo-list/
+
+Open `index.html` in a browser: add, complete, delete and filter tasks, with a progress bar. Tasks are saved in `localStorage`.
