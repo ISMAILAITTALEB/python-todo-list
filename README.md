@@ -19,3 +19,11 @@ python todo.py clear
 - Clear all completed tasks
 - Data persists in `tasks.json`
 - No external dependencies — Python 3 only
+
+## Graphical design (GUI)
+
+```bash
+python gui.py
+```
+
+Clean minimal design — white cards, charcoal text, blue accent. Click the circle to complete a task, ✕ to delete, Enter to add. Shares the same `tasks.json` with the CLI.
